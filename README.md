@@ -26,7 +26,7 @@ Statistics projects completed at Tamkang University, Department of Statistics (2
 
 **Result:** All 10 actual values fell within the 95% prediction interval.
 
-**Files:** [report.pdf](./01-time-series-mrt-ridership/report.pdf)
+**Files:** [report.pdf](./01-time-series-mrt-ridership/report.pdf), [data.xlsx](./01-time-series-mrt-ridership/data.xlsx)
 
 ---
 
@@ -46,7 +46,7 @@ Statistics projects completed at Tamkang University, Department of Statistics (2
 
 **Note:** The dataset is small (73 records), so results reflect a course-project scale.
 
-**Files:** [report.pdf](./02-regression-aqi/report.pdf)
+**Files:** [report.pdf](./02-regression-aqi/report.pdf), [data.xlsx](./02-regression-aqi/data.xlsx)
 
 ---
 
